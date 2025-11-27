@@ -10,7 +10,7 @@ def main():
         color = input("Введите цвет (белый, серый металлик и т.д.): ")
         
         cost = calc.calculate_cost(part, color)
-        print(f"Стоимость покраски: {cost} руб.")
+        print(f"Цена услуги окраски: {cost}")
     except ValueError as e:
         print(f"Ошибка: {e}")
 
